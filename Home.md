@@ -1,9 +1,7 @@
-# Wiki
-
 Library documentation:
-* [[Basic usage|basic-usage]]
-* Schematics
-* Adding your own devices
+* [[Basic usage|Basic usage]]
+* [[Schematics|Schematics]]
+* [[Adding your own devices|Adding devices]]
 
 Devices:
-* one-2408
+* [[one-2408|one-2408]]
