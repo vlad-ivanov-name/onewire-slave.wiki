@@ -1,0 +1,1 @@
+[<< Back to wiki home](https://github.com/resetnow/one-slave/wiki)
