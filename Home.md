@@ -5,4 +5,4 @@ Library documentation:
 
 Devices:
 * [[one-2408|one-2408]]
-* [[one-2408|one-2408-pwm]]
+* [[one-2408-pwm|one-2408-pwm]]
